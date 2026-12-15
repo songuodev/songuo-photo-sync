@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b2340">
+  <meta name="description" content="松果快传按原图备份、不压缩；两部手机可在外通过蓝牙直接互传原图。支持 NAS/SMB、WebDAV、FTP/FTPS/SFTP、S3 等存储。">
+  <meta name="keywords" content="松果快传,家庭照片 NAS,原图备份,不压缩照片,蓝牙传照片,手机互传原图,手机照片备份,NAS 照片备份,无线照片传输,iPad 图片传输,photo sync,photo backup,SMB,WebDAV,SFTP,S3">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="松果快传｜家庭照片 NAS 与无线传输">
+  <meta property="og:description" content="手机照片备份到家庭 NAS 和多种存储；在手机、iPad 与电脑之间无线互传，整理家庭照片库。">
+  <meta property="og:image" content="assets/diagrams/photo-backup-flow.jpg">
+  <title>松果快传｜家庭照片 NAS 与无线传输</title>
+  <link rel="icon" href="assets/images/pinecone-transfer.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"SoftwareApplication",
+    "name":"松果快传",
+    "alternateName":"Songuo Photo Sync",
+    "applicationCategory":"MultimediaApplication",
+    "operatingSystem":"Windows, macOS, Linux, Android, iOS",
+    "description":"家庭照片 NAS 与多存储备份工具，按原图备份不压缩，支持两部手机通过蓝牙直接互传原图，以及手机、iPad 与电脑传输。",
+    "url":"https://songuo.motoagent.net/",
+    "featureList":["Original photo backup without compression or re-encoding","Direct Bluetooth photo transfer between phones without a desktop client","NAS and SMB backup","WebDAV, FTP, FTPS, SFTP, USB, and S3-compatible storage","Phone, iPad, and computer transfer","Family photo organization","Desktop photo editing and AI image tools"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-zh">跳到正文</a>
+  <header class="site-header">
+    <a class="brand" href="#top-zh" aria-label="松果快传首页">
+      <img src="assets/images/pinecone-transfer.png" alt="" width="40" height="40">
+      <span class="brand-copy-zh"><strong>松果快传</strong><small>家庭照片 · NAS · Photo Sync</small></span>
+      <span class="brand-copy-en" hidden><strong>Songuo Photo Sync</strong><small>Family Photo NAS</small></span>
+    </a>
+    <nav class="nav-links nav-zh" aria-label="主导航">
+      <a href="#scenes-zh">使用场景</a><a href="#storage-zh">存储方式</a><a href="#steps-zh">快速上手</a><a href="#faq-zh">常见问题</a>
+    </nav>
+    <nav class="nav-links nav-en" aria-label="Main navigation" hidden>
+      <a href="#scenes-en">Scenarios</a><a href="#storage-en">Storage</a><a href="#steps-en">Get started</a><a href="#faq-en">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <div class="language-switch" role="group" aria-label="选择语言 / Language">
+        <button type="button" data-set-lang="zh" aria-pressed="true">简中</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="header-cta" href="https://songuo.motoagent.net/downloads.html" target="_blank" rel="noreferrer"><span class="cta-zh">获取客户端</span><span class="cta-en" hidden>Get the app</span><span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main-zh" class="locale locale-zh">
+    <section class="hero" id="top-zh">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span>家庭照片 NAS · 原图备份 · 蓝牙互传</p>
+        <h1>手机里的照片，<br><em>回到家里好好保存。</em></h1>
+        <p class="hero-lede">照片按原文件备份，不压缩、不重新编码。支持多种 NAS、网盘和对象存储；两部手机在外也能通过蓝牙直接互传原图，无需电脑端。</p>
+        <div class="hero-actions"><a class="button button-primary" href="https://songuo.motoagent.net/downloads.html" target="_blank" rel="noreferrer">查看客户端下载 <span aria-hidden="true">↗</span></a><a class="button button-outline" href="#scenes-zh">了解使用场景 <span aria-hidden="true">↓</span></a></div>
+        <div class="hero-proof"><span>原图传输 · 不压缩</span><span>手机蓝牙直接互传</span><span>NAS、网盘与 S3 存储</span></div>
+      </div>
+      <figure class="hero-visual"><img fetchpriority="high" decoding="async" src="assets/diagrams/photo-backup-flow.jpg" alt="手机照片无线备份到家庭 NAS 和电脑，并在手机与 iPad 之间直接传输的场景示意"><figcaption>家庭照片备份与设备互传示意 · MotoAgent 生成图，非客户端截图</figcaption></figure>
+      <span class="hero-index" aria-hidden="true">FAMILY PHOTO STORAGE / MADE SIMPLE</span>
+    </section>
+
+    <section class="manifesto section-shell">
+      <p class="section-label">家庭照片，按你的方式保存</p>
+      <h2>照片越拍越多，<br><span>保存和查找不必越来越难。</span></h2>
+      <div class="problem-grid">
+        <article><span>01</span><h3>手机空间不够</h3><p>把照片视频备份到家庭存储，给手机腾出空间。</p></article>
+        <article><span>02</span><h3>NAS 不好连接</h3><p>手机端添加存储位置，测试连接后即可选择备份目标。</p></article>
+        <article><span>03</span><h3>全家照片混在一起</h3><p>按家庭成员和设备归档，知道照片来自谁、哪部手机。</p></article>
+        <article><span>04</span><h3>旧照片难查找</h3><p>用时间、文件名、成员、设备和标签筛选媒体库。</p></article>
+      </div>
+    </section>
+
+    <section class="scenarios section-shell" id="scenes-zh">
+      <div class="section-heading"><div><p class="section-label">从手机到家庭媒体库</p><h2>备份、互传、整理，<br>每一步都清楚。</h2></div><p>手机端连接备份目标并发送照片；电脑端集中接收、整理和查找。原片与归档副本分开管理。</p></div>
+
+      <article class="story story-reverse">
+        <div class="story-copy"><span class="story-number">01 / BACK UP AT HOME</span><h3>原图备份到 NAS、网盘或对象存储</h3><p>按原文件备份，不压缩、不重新编码，保留原图画质及文件内已有信息。手机端可添加 NAS/SMB、WebDAV、FTP、FTPS、SFTP、USB 和 S3 兼容对象存储，也可备份到运行松果快传的家庭电脑。</p><p>不想把照片放在家里的电脑上，就连接你已有的网盘、服务器或对象存储。选好目标后可手动开始或配置自动备份；中断后可继续未完成内容，已保存文件保留。</p><ul class="feature-points"><li>原图文件 · 不压缩不重编码</li><li>NAS、WebDAV、FTP/FTPS/SFTP、S3</li><li>备份不会自动删除手机原片</li></ul></div>
+        <figure class="story-image"><img loading="lazy" decoding="async" src="assets/diagrams/photo-backup-flow.jpg" alt="手机、家庭 NAS 与电脑之间的照片备份关系示意"><figcaption>存储关系示意图 · 连接选项以客户端为准</figcaption></figure>
+      </article>
+
+      <article class="story">
+        <div class="story-copy"><span class="story-number">02 / PHONE TO IPAD</span><h3>人在外面，两部手机也能蓝牙直传原图</h3><p>两部手机都安装松果快传，即可通过蓝牙发现并直接互传照片，不需要电脑端、家庭 NAS 或外出网络。手机与 iPad 也可直接互传图片，电脑可以向手机发送文件。</p><p>照片和文件按原文件传输，不压缩、不重新编码，保留原图画质及文件内已有信息。接收方确认后开始接收。</p><ul class="feature-points"><li>手机对手机 · 蓝牙直连</li><li>无需电脑端或家庭 Wi-Fi</li><li>原图原文件 · 不压缩不重编码</li></ul></div>
+        <figure class="story-image"><img loading="lazy" decoding="async" src="assets/screenshots/phone-ipad-transfer.png" alt="松果快传真实设备列表和接收确认界面，设备名称与型号已遮盖"><figcaption>真实客户端截图 · 设备名称和型号已遮盖</figcaption></figure>
+      </article>
+
+      <article class="story story-reverse">
+        <div class="story-copy"><span class="story-number">03 / FAMILY LIBRARY</span><h3>家人和设备各有归档位置</h3><p>电脑端媒体库可按家庭成员、设备、年份和月份浏览照片。用文件名、时间线和自定义标签筛选，按需要复制、移动、重命名或放入回收站。</p><p>松果快传精确识别内容完全相同的文件，减少重复存储；相似、连拍、裁剪或重新导出的照片不会自动合并。</p><ul class="feature-points"><li>按成员、设备和日期浏览</li><li>搜索、时间线和标签筛选</li><li>精确识别完全相同的文件</li></ul></div>
+        <figure class="story-image"><img loading="lazy" decoding="async" src="assets/images/photo-library-concept.png" alt="家庭照片媒体库概念图，展示照片时间线和筛选工具"><figcaption>MotoAgent 生成的媒体库示意 · 非真实客户端截图</figcaption></figure>
+      </article>
+
+      <article class="story">
+        <div class="story-copy"><span class="story-number">04 / EDIT & CREATE</span><h3>桌面图片编辑与 AI 图片工具</h3><p>桌面端提供裁剪、光线、尺寸、清晰度和标记。AI 图片工具涵盖照片修复与增强、去背景、去人物、高清放大、人像、家庭合照、扩图和商品图片处理。</p><p>AI 结果另存为新文件，不覆盖原图。需要远端处理时，客户端会在提交前提示并由用户确认；具体工具以当前客户端显示为准。</p><ul class="feature-points"><li>日常调整和图片标记</li><li>照片修复、人像和背景清理</li><li>原图保留，结果单独保存</li></ul></div>
+        <figure class="story-image"><img loading="lazy" decoding="async" src="assets/screenshots/desktop-photo-editing.png" alt="松果快传桌面端照片编辑真实截图，文件名已遮盖"><figcaption>真实桌面端截图 · 文件名已遮盖</figcaption></figure>
+      </article>
+    </section>
+
+    <section class="source-section" id="storage-zh">
+      <div class="section-shell">
+        <div class="section-heading section-heading-light"><div><p class="section-label">存储由你选择</p><h2>不止电脑硬盘，<br>NAS 与多种存储都能接入。</h2></div><p>不想存到家里的电脑？手机端可连接 NAS、WebDAV 网盘、FTP/SFTP 文件服务器或 S3 对象存储，按自己的存储方式选择目标。</p></div>
+        <div class="source-grid">
+          <div class="source-column"><p>家庭与网络存储</p><ul><li><span>电脑</span><small>运行松果快传的家庭电脑</small></li><li><span>NAS / SMB</span><small>NAS、路由器或电脑共享目录</small></li><li><span>WebDAV</span><small>支持 WebDAV 的网盘或服务器</small></li></ul></div>
+          <div class="source-core"><span class="core-note">SONGUO PHOTO SYNC</span><span class="core-disc" aria-hidden="true">⌂</span><strong>家庭照片库</strong><small>备份 · 归档 · 搜索 · 整理</small></div>
+          <div class="source-column"><p>更多备份目标</p><ul><li><span>FTP / FTPS / SFTP</span><small>连接文件服务器</small></li><li><span>USB 存储</span><small>手机连接并授权访问的存储设备</small></li><li><span>S3 兼容对象存储</span><small>标准 S3、阿里云 OSS、腾讯云 COS</small></li></ul></div>
+        </div>
+        <p class="network-note"><span>i</span>FTP 是明文协议，建议仅在可信网络使用。USB 在这里指手机可访问的外接存储目标，不是手机到电脑的 USB 传输。</p>
+      </div>
+    </section>
+
+    <section class="setup section-shell" id="steps-zh">
+      <div class="setup-intro"><p class="section-label">从安装到第一次备份</p><h2>几步开始，<br>先把照片保存好。</h2><p>从手机和家庭 NAS 开始就够了。其他存储位置可以之后再添加。</p><a class="text-link" href="https://songuo.motoagent.net/b51820d6f1d2bfb7dbf7eec8d0974817a/help" target="_blank" rel="noreferrer">阅读完整使用帮助 <span aria-hidden="true">↗</span></a></div>
+      <ol class="setup-steps">
+        <li><span>01</span><div><b>安装对应设备版本</b><p>到官网下载电脑端和手机端客户端。</p></div></li>
+        <li><span>02</span><div><b>准备 NAS 或其他存储</b><p>开启 SMB 共享，或准备 WebDAV、SFTP、S3 等连接信息。</p></div></li>
+        <li><span>03</span><div><b>手机端添加位置并测试</b><p>填写服务器地址、目录和访问权限，确认连接成功。</p></div></li>
+        <li><span>04</span><div><b>授权照片并选择备份内容</b><p>选择照片、视频及存储目标，手动开始或配置自动备份。</p></div></li>
+        <li><span>05</span><div><b>用蓝牙互传原图，或整理媒体库</b><p>两部手机开启蓝牙并打开松果快传，选择附近设备；接收方确认后即可传原图。归档内容可在电脑端按成员、设备、时间和标签查找。</p></div></li>
+      </ol>
+    </section>
+
+    <section class="faq-section" id="faq-zh">
+      <div class="section-shell faq-shell">
+        <div class="faq-heading"><p class="section-label">常见问题</p><h2>开始之前，<br>先把疑问说清楚。</h2><p>从 NAS 连接到原片保护，常见问题都在这里。</p></div>
+        <div class="faq-list">
+          <details><summary>松果快传可以直接备份到家庭 NAS 吗？</summary><p>可以。手机端支持 NAS 或共享文件夹（SMB），也可配置 WebDAV、FTP、FTPS、SFTP、USB 和 S3 兼容存储。NAS 需要开启对应服务并提供写入权限。</p></details>
+          <details><summary>照片备份和互传会压缩吗？</summary><p>不会。按原文件传输，不压缩、不重新编码，保留原图画质及文件内已有信息。</p></details>
+          <details><summary>两部手机在外面，没有电脑可以互传原图吗？</summary><p>可以。两部手机安装松果快传后可通过蓝牙发现并直接互传照片，不需要电脑端或家庭 Wi-Fi。接收方确认后开始接收。</p></details>
+          <details><summary>不想把照片放在家里的电脑上，还能存到哪里？</summary><p>可在手机端添加 NAS/SMB、WebDAV、FTP、FTPS、SFTP 或 S3 兼容对象存储，也可选择手机可访问并授权的 USB 存储。使用你已有的网盘、服务器或对象存储服务，按服务商提供的参数连接。</p></details>
+          <details><summary>备份会删除手机里的原照片吗？</summary><p>不会自动删除。手机原片与电脑端归档整理分开管理；删除手机原片需要单独操作和确认。</p></details>
+          <details><summary>备份中断后怎么办？</summary><p>重新打开松果快传并连接原来的设备或存储位置，继续未完成内容。Android 和 iOS 的后台运行时机由系统管理，前台手动备份可用。</p></details>
+          <details><summary>相似照片会被自动合并吗？</summary><p>不会。松果快传只精确识别内容完全相同的文件；相似照片由你决定如何整理。</p></details>
+          <details><summary>手机和电脑必须插 USB 数据线吗？</summary><p>不需要。手机与电脑通过网络连接；USB 存储是可选备份目标。</p></details>
+          <details><summary>AI 处理会覆盖原图吗？</summary><p>不会。AI 结果另存为新文件。需要远端处理的功能会在提交前由你确认；可用工具以当前客户端为准。</p></details>
+          <details><summary>电脑和手机端支持哪些系统？</summary><p>电脑端支持 Windows、macOS 和 Linux；手机端支持 Android 与 iOS。iPad 使用相应 iOS 客户端，安装方式请查看官网。</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing section-shell"><div><p class="section-label">让每一张照片都有归处</p><h2>手机、家庭 NAS、每一位家人，<br><span>把回忆收拾得明明白白。</span></h2><p>从一部手机和一个家庭存储位置开始体验松果快传。</p></div><a class="button button-primary" href="https://songuo.motoagent.net/downloads.html" target="_blank" rel="noreferrer">查看客户端下载 <span aria-hidden="true">↗</span></a></section>
+    <footer class="site-footer"><a class="brand brand-footer" href="#top-zh"><img src="assets/images/pinecone-transfer.png" alt="" width="36" height="36"><span class="brand-copy-zh"><strong>松果快传</strong><small>家庭照片 NAS · Photo Sync</small></span><span class="brand-copy-en" hidden><strong>Songuo Photo Sync</strong><small>Family Photo NAS</small></span></a><p>手机照片备份、NAS 存储、家庭媒体库与跨设备无线传输。</p><div class="footer-links"><a href="https://songuo.motoagent.net/" target="_blank" rel="noreferrer">官网</a><a href="https://songuo.motoagent.net/downloads.html" target="_blank" rel="noreferrer">下载</a><a href="https://songuo.motoagent.net/b51820d6f1d2bfb7dbf7eec8d0974817a/help" target="_blank" rel="noreferrer">帮助</a><a href="mailto:info@motoagent.net">info@motoagent.net</a><span>QQ 群：1130860872</span></div></footer>
+  </main>
+
+  <main class="locale locale-en" id="main-en" hidden>
+    <section class="hero" id="top-en">
+      <div class="hero-copy"><p class="eyebrow"><span class="eyebrow-dot"></span>FAMILY PHOTO NAS · ORIGINAL QUALITY · BLUETOOTH TRANSFER</p><h1>Your phone photos,<br><em>safe at home.</em></h1><p class="hero-lede">Back up original photo files without compression or re-encoding. Connect a NAS, cloud drive, or object storage; two phones can also transfer original photos over Bluetooth while away, with no desktop client.</p><div class="hero-actions"><a class="button button-primary" href="https://songuo.motoagent.net/downloads.html" target="_blank" rel="noreferrer">Official downloads <span aria-hidden="true">↗</span></a><a class="button button-outline" href="#scenes-en">Explore how it works <span aria-hidden="true">↓</span></a></div><div class="hero-proof"><span>Original files · no compression</span><span>Phone-to-phone Bluetooth</span><span>NAS, cloud, and S3 storage</span></div></div>
+      <figure class="hero-visual"><img fetchpriority="high" decoding="async" src="assets/diagrams/photo-backup-flow.jpg" alt="Scenario illustration of wireless phone photo backup to a home NAS and computer, plus direct transfer between phone and iPad"><figcaption>Family photo backup and device transfer · MotoAgent-generated illustration, not a client screenshot</figcaption></figure><span class="hero-index" aria-hidden="true">FAMILY PHOTO STORAGE / MADE SIMPLE</span>
+    </section>
+    <section class="manifesto section-shell"><p class="section-label">Family photos, stored your way</p><h2>More photos shouldn’t mean<br><span>more work to save and find them.</span></h2><div class="problem-grid"><article><span>01</span><h3>Phone storage is full</h3><p>Back up photos and videos to family storage to free up room.</p></article><article><span>02</span><h3>NAS setup feels complicated</h3><p>Add a destination from mobile, test the connection, and choose where to back up.</p></article><article><span>03</span><h3>Everyone’s photos get mixed</h3><p>Organize by family member and device to keep photo sources clear.</p></article><article><span>04</span><h3>Old photos are hard to find</h3><p>Filter the library by date, filename, member, device, and tags.</p></article></div></section>
+    <section class="scenarios section-shell" id="scenes-en"><div class="section-heading"><div><p class="section-label">From phone to family library</p><h2>Back up, transfer, organize.<br>Know what happens at each step.</h2></div><p>Mobile connects to backup destinations and sends photos. Desktop receives, organizes, and finds family media. Originals and archived copies stay separate.</p></div>
+      <article class="story story-reverse"><div class="story-copy"><span class="story-number">01 / BACK UP AT HOME</span><h3>Back up original photos to NAS, cloud, or object storage</h3><p>Songuo transfers original files without compression or re-encoding, preserving image quality and information already embedded in each file. Mobile destinations include NAS/SMB, WebDAV, FTP, FTPS, SFTP, USB, and S3-compatible object storage, plus a home computer running Songuo.</p><p>Prefer not to store photos on a home computer? Connect a drive, server, or object-storage service you already use. Start manually or configure automatic backup; reconnect after an interruption to continue unfinished items.</p><ul class="feature-points"><li>Original files · no compression or re-encoding</li><li>NAS, WebDAV, FTP/FTPS/SFTP, and S3</li><li>Backups do not automatically delete phone originals</li></ul></div><figure class="story-image"><img loading="lazy" decoding="async" src="assets/diagrams/photo-backup-flow.jpg" alt="Scenario illustration of phone, home NAS, and computer photo backup"><figcaption>Storage scenario · options depend on the client</figcaption></figure></article>
+      <article class="story"><div class="story-copy"><span class="story-number">02 / PHONE TO IPAD</span><h3>Share original photos by Bluetooth, even away from home</h3><p>Install Songuo on both phones to discover each other and transfer photos directly over Bluetooth. No desktop client, home NAS, or Wi-Fi network is needed. Phones and iPad can also share pictures directly, and desktop can send files to mobile.</p><p>Photos and files are transferred as originals without compression or re-encoding, preserving image quality and information embedded in the file. The recipient confirms before receiving.</p><ul class="feature-points"><li>Direct phone-to-phone Bluetooth</li><li>No desktop client or home Wi-Fi</li><li>Original files · no compression</li></ul></div><figure class="story-image"><img loading="lazy" decoding="async" src="assets/screenshots/phone-ipad-transfer.png" alt="Real Songuo device list and receiver confirmation screen, with device names and models redacted"><figcaption>Real client screenshot · device names and models redacted</figcaption></figure></article>
+      <article class="story story-reverse"><div class="story-copy"><span class="story-number">03 / FAMILY LIBRARY</span><h3>A clear place for each family member and device</h3><p>Browse the desktop media library by family member, device, year, and month. Search filenames, use a timeline, and organize with tags. Copy, move, rename, or send archived items to the recycle bin.</p><p>Songuo identifies files with identical content for exact duplicate handling. Similar, burst, cropped, or re-exported photos are not automatically merged.</p><ul class="feature-points"><li>Browse by member, device, and date</li><li>Search, timeline, and tags</li><li>Identify exact duplicates</li></ul></div><figure class="story-image"><img loading="lazy" decoding="async" src="assets/images/photo-library-concept.png" alt="Concept illustration of a family photo library with a timeline and filter controls"><figcaption>MotoAgent-generated library concept · not a client screenshot</figcaption></figure></article>
+      <article class="story"><div class="story-copy"><span class="story-number">04 / EDIT & CREATE</span><h3>Desktop editing and AI image tools</h3><p>Desktop includes crop, light, size, clarity, and markup tools. AI tools cover photo restoration and enhancement, background or people removal, upscaling, portraits, family photos, image expansion, and product images.</p><p>AI output is saved separately, preserving the original. Remote processing asks for confirmation before submission; available tools depend on the current client.</p><ul class="feature-points"><li>Everyday adjustments and markup</li><li>Restoration, portraits, and background cleanup</li><li>Original stays unchanged</li></ul></div><figure class="story-image"><img loading="lazy" decoding="async" src="assets/screenshots/desktop-photo-editing.png" alt="Real Songuo desktop photo editing screenshot with the source filename redacted"><figcaption>Real desktop screenshot · source filename redacted</figcaption></figure></article>
+    </section>
+    <section class="source-section" id="storage-en"><div class="section-shell"><div class="section-heading section-heading-light"><div><p class="section-label">Choose your storage</p><h2>More than a computer drive.<br>Connect a NAS and more.</h2></div><p>Prefer not to store photos on a home computer? Connect a NAS, WebDAV drive, FTP/SFTP server, or S3 object storage from mobile and choose where your photos go.</p></div><div class="source-grid"><div class="source-column"><p>Home and network storage</p><ul><li><span>Computer</span><small>A home computer running Songuo</small></li><li><span>NAS / SMB</span><small>NAS, router, or computer shared folders</small></li><li><span>WebDAV</span><small>WebDAV-enabled drives and servers</small></li></ul></div><div class="source-core"><span class="core-note">SONGUO PHOTO SYNC</span><span class="core-disc" aria-hidden="true">⌂</span><strong>Family photo library</strong><small>Back up · organize · search</small></div><div class="source-column"><p>More destinations</p><ul><li><span>FTP / FTPS / SFTP</span><small>Connect to file servers</small></li><li><span>USB storage</span><small>Connected and authorized by the phone</small></li><li><span>S3-compatible object storage</span><small>Standard S3, Alibaba Cloud OSS, Tencent COS</small></li></ul></div></div><p class="network-note"><span>i</span>FTP is unencrypted and should be limited to trusted networks. USB here means external storage the phone can access, not USB phone-to-computer transfer.</p></div></section>
+    <section class="setup section-shell" id="steps-en"><div class="setup-intro"><p class="section-label">From installation to the first backup</p><h2>Start in a few steps.<br>Keep photos safe at home.</h2><p>Begin with a phone and a home NAS. Add other destinations whenever you need them.</p><a class="text-link" href="https://songuo.motoagent.net/b51820d6f1d2bfb7dbf7eec8d0974817a/help" target="_blank" rel="noreferrer">Read the full user guide <span aria-hidden="true">↗</span></a></div><ol class="setup-steps"><li><span>01</span><div><b>Install the right versions</b><p>Get the desktop and mobile clients from official downloads.</p></div></li><li><span>02</span><div><b>Prepare the NAS or destination</b><p>Enable an SMB share or prepare WebDAV, SFTP, S3, or other connection details.</p></div></li><li><span>03</span><div><b>Add and test a destination</b><p>Enter the server address, directory, and access details from mobile.</p></div></li><li><span>04</span><div><b>Allow photo access and choose media</b><p>Select photos, videos, and a destination; start manually or configure automatic backup.</p></div></li><li><span>05</span><div><b>Share original photos over Bluetooth</b><p>Open Songuo and Bluetooth on both phones, select the nearby recipient, then confirm on the receiving phone.</p></div></li></ol></section>
+    <section class="faq-section" id="faq-en"><div class="section-shell faq-shell"><div class="faq-heading"><p class="section-label">Frequently asked questions</p><h2>Clear answers<br>before you get started.</h2><p>NAS connections, source photos, and backup recovery.</p></div><div class="faq-list"><details><summary>Can Songuo back up directly to a home NAS?</summary><p>Yes. Add an NAS or shared folder over SMB, enter the address, share, and access details, then test the connection. WebDAV, FTP, FTPS, SFTP, USB, and S3-compatible storage are also available.</p></details><details><summary>Are photos compressed during backup or transfer?</summary><p>No. Songuo transfers the original file without compression or re-encoding, preserving image quality and information already embedded in the file.</p></details><details><summary>Can two phones transfer original photos away from home without a computer?</summary><p>Yes. Install Songuo on both phones to discover each other and transfer photos directly over Bluetooth. No desktop client or home Wi-Fi is needed; the recipient confirms before receiving.</p></details><details><summary>Where can I back up photos without using a home computer?</summary><p>Add NAS/SMB, WebDAV, FTP, FTPS, SFTP, or S3-compatible object storage from mobile. USB storage the phone can access and authorize is also supported. Use the connection details provided by your storage service.</p></details><details><summary>Does backup delete originals from my phone?</summary><p>No automatic deletion. Phone originals are separate from desktop library organization; deleting originals requires a separate action and confirmation.</p></details><details><summary>What if a backup is interrupted?</summary><p>Reopen the client and reconnect to the same device or destination to continue unfinished items. Android and iOS manage background activity; foreground manual backup remains available.</p></details><details><summary>Are similar photos merged automatically?</summary><p>No. Songuo identifies files with identical content for exact duplicate handling. You decide what to do with similar photos.</p></details><details><summary>Do I need a USB cable between phone and computer?</summary><p>No. They connect over a network. USB storage is an optional backup destination.</p></details><details><summary>Will AI processing overwrite the original?</summary><p>No. AI results are saved as new files. Remote processing asks for confirmation before submission; available tools depend on the current client.</p></details><details><summary>Which desktop and mobile systems are supported?</summary><p>Desktop supports Windows, macOS, and Linux; mobile supports Android and iOS. iPad uses the corresponding iOS client. See the official website for installation details.</p></details></div></div></section>
+    <section class="closing section-shell"><div><p class="section-label">Give every photo a place to belong</p><h2>Phones, home NAS, every family member.<br><span>Keep the memories in order.</span></h2><p>Start with one phone and one home storage destination.</p></div><a class="button button-primary" href="https://songuo.motoagent.net/downloads.html" target="_blank" rel="noreferrer">Official downloads <span aria-hidden="true">↗</span></a></section>
+    <footer class="site-footer"><a class="brand brand-footer" href="#top-en"><img src="assets/images/pinecone-transfer.png" alt="" width="36" height="36"><span class="brand-copy-zh" hidden><strong>松果快传</strong><small>家庭照片 NAS · Photo Sync</small></span><span class="brand-copy-en"><strong>Songuo Photo Sync</strong><small>Family Photo NAS · Wireless Transfer</small></span></a><p>Phone photo backup, NAS storage, family library, and wireless transfer.</p><div class="footer-links"><a href="https://songuo.motoagent.net/" target="_blank" rel="noreferrer">Website</a><a href="https://songuo.motoagent.net/downloads.html" target="_blank" rel="noreferrer">Downloads</a><a href="https://songuo.motoagent.net/b51820d6f1d2bfb7dbf7eec8d0974817a/help" target="_blank" rel="noreferrer">Help</a><a href="mailto:info@motoagent.net">info@motoagent.net</a><span>QQ group: 1130860872</span></div></footer>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>
